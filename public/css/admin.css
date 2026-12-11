@@ -1,7 +1,7 @@
 /* Admin dashboard. Builds on the tokens in app.css; quieter than the public site. */
-body.admin { background: #0b0b0b; }
+body.admin { background: #0b0a08; }
 .adm { display: grid; grid-template-columns: 248px 1fr; min-height: 100vh; }
-.adm__side { position: sticky; top: 0; height: 100vh; display: flex; flex-direction: column; gap: 18px; padding: 20px 14px; background: #000; border-right: 1px solid var(--line); overflow-y: auto; }
+.adm__side { position: sticky; top: 0; height: 100vh; display: flex; flex-direction: column; gap: 18px; padding: 20px 14px; background: #050403; border-right: 1px solid var(--line); overflow-y: auto; }
 .adm__side .brand { padding: 4px 8px 10px; }
 .adm__side .brand__name { font-size: 22px; }
 .adm__nav { display: grid; gap: 2px; }
@@ -9,14 +9,14 @@ body.admin { background: #0b0b0b; }
 .adm__nav a .icon { width: 19px; height: 19px; }
 .adm__nav a:hover { background: var(--booth); color: var(--text); }
 .adm__nav a[aria-current="page"] { background: var(--booth-2); color: var(--text); box-shadow: inset 3px 0 0 var(--velvet); }
-.adm__nav .count { margin-left: auto; background: var(--velvet); color: #fff; font-size: 11.5px; font-weight: 700; border-radius: 9px; padding: 0 7px; line-height: 19px; }
+.adm__nav .count { margin-left: auto; background: var(--velvet); color: var(--on-gold); font-size: 11.5px; font-weight: 700; border-radius: 9px; padding: 0 7px; line-height: 19px; }
 .adm__me { margin-top: auto; display: grid; gap: 2px; padding-top: 14px; border-top: 1px solid var(--line); }
 .adm__me p { display: grid; margin: 0 10px 8px; }
 .adm__me a, .adm__me button { display: flex; align-items: center; gap: 10px; padding: 8px 10px; border: 0; background: none; border-radius: 7px; color: var(--dust); text-decoration: none; font-size: 14px; cursor: pointer; text-align: left; }
 .adm__me a:hover, .adm__me button:hover { background: var(--booth); color: var(--text); }
 .adm__me .icon { width: 17px; height: 17px; }
 .adm__main { min-width: 0; }
-.adm__top { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 14px; min-height: 64px; padding: 12px clamp(16px, 3vw, 36px); background: #0b0b0b; border-bottom: 1px solid var(--line); }
+.adm__top { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 14px; min-height: 64px; padding: 12px clamp(16px, 3vw, 36px); background: #0b0a08; border-bottom: 1px solid var(--line); }
 .adm__top h1 { font-size: 21px; margin: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .adm__actions { margin-left: auto; display: flex; gap: 8px; flex: none; }
 .adm__burger { display: none; background: none; border: 0; padding: 6px; cursor: pointer; }
@@ -52,7 +52,7 @@ a.stat[href]:hover { border-color: var(--line-strong); }
 .chart-fig figcaption { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; font-weight: 600; font-size: 15px; margin-bottom: 8px; }
 .chart { position: relative; width: 100%; height: 190px; }
 .chart svg { display: block; overflow: visible; }
-.chart__grid { stroke: #262626; stroke-width: 1; shape-rendering: crispEdges; }
+.chart__grid { stroke: #2a251b; stroke-width: 1; shape-rendering: crispEdges; }
 .chart__tick { fill: var(--dust); font: 500 11.5px var(--font); font-variant-numeric: tabular-nums; }
 .chart__hit { fill: transparent; cursor: default; }
 .chart__hit.is-hover { fill: rgba(255,255,255,0.05); }
@@ -141,7 +141,7 @@ fieldset.field legend { margin-bottom: 6px; padding: 0; }
 .uploader { margin-top: 18px; }
 .uploader--compact { margin-top: 0; }
 .dropzone { display: grid; justify-items: center; gap: 6px; padding: 28px 20px; border: 1.5px dashed #3d3d3d; border-radius: 12px; background: #101010; text-align: center; cursor: pointer; transition: border-color .15s, background-color .15s; margin-bottom: 14px; }
-.dropzone:hover, .dropzone.is-over { border-color: var(--signal); background: rgba(209,31,46,0.06); }
+.dropzone:hover, .dropzone.is-over { border-color: var(--signal); background: rgba(201,162,75,0.08); }
 .dropzone__icon { width: 30px; height: 30px; color: var(--dust); }
 .upload-list { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 10px; }
 .upload-list:empty { display: none; }
@@ -213,3 +213,12 @@ fieldset.field legend { margin-bottom: 6px; padding: 0; }
   .adm__actions .btn span { display: none; }
 }
 .uploader .field--inline { max-width: 320px; }
+
+/* Gold & black finish */
+.adm__nav a[aria-current="page"] { color: var(--velvet-hi); box-shadow: inset 2px 0 0 var(--velvet); }
+.adm__top h1, .adm-auth h1 { font-family: var(--display); font-weight: 600; font-size: 28px; }
+.stat { border-radius: 4px; }
+.stat__value { font-family: var(--display); font-weight: 600; font-size: 40px; color: var(--velvet-hi); }
+.stat__label { text-transform: uppercase; letter-spacing: 0.12em; font-size: 12px; }
+.table th { text-transform: uppercase; letter-spacing: 0.1em; font-size: 11.5px; }
+.table--rows tbody tr:hover { background: rgba(201,162,75,0.05); }

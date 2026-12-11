@@ -32,7 +32,7 @@ function shell(req, { title, body, actions = '', active = '', data = null, bare 
 <title>${title} | ${s.site_name} admin</title>
 <meta name="robots" content="noindex, nofollow">
 <meta name="csrf-token" content="${req.csrfToken}">
-<meta name="theme-color" content="#000000">
+<meta name="theme-color" content="#070605">
 <link rel="icon" href="${asset('img/favicon.svg')}" type="image/svg+xml">
 <link rel="stylesheet" href="${asset('css/app.css')}">
 <link rel="stylesheet" href="${asset('css/admin.css')}">
@@ -129,11 +129,11 @@ function dashboard(req, d) {
     <div class="charts">
       <figure class="chart-fig">
         <figcaption><span>Views per day</span><span class="muted small">${d.totals.views30.toLocaleString('en')} in total</span></figcaption>
-        <div class="chart" data-chart="views" data-color="#338ced" data-unit="view" role="img" aria-label="Column chart of views per day for the last 30 days, ${d.totals.views30} in total. The data is also in the table below."></div>
+        <div class="chart" data-chart="views" data-color="#d9b862" data-unit="view" role="img" aria-label="Column chart of views per day for the last 30 days, ${d.totals.views30} in total. The data is also in the table below."></div>
       </figure>
       <figure class="chart-fig">
         <figcaption><span>Completed downloads per day</span><span class="muted small">${d.totals.downloads30.toLocaleString('en')} in total</span></figcaption>
-        <div class="chart" data-chart="downloads" data-color="#e76624" data-unit="download" role="img" aria-label="Column chart of completed downloads per day for the last 30 days, ${d.totals.downloads30} in total. The data is also in the table below."></div>
+        <div class="chart" data-chart="downloads" data-color="#a89572" data-unit="download" role="img" aria-label="Column chart of completed downloads per day for the last 30 days, ${d.totals.downloads30} in total. The data is also in the table below."></div>
       </figure>
     </div>
     <details class="chart-table">

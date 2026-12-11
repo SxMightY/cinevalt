@@ -221,4 +221,4 @@ demo/                  demo catalogue, original artwork, sample clips and subtit
 test/                  end-to-end tests
 ```
 
-Fonts: Anton and Fira Sans, both under the SIL Open Font License (licences in `public/fonts/`). Demo titles, people and artwork are fictional and were made for this project.
+Fonts: Cormorant Garamond and Jost, both under the SIL Open Font License (licences in `public/fonts/`). Demo titles, people and artwork are fictional and were made for this project.

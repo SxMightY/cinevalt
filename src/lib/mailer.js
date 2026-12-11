@@ -197,13 +197,13 @@ function startMailer() {
 // Simple branded HTML wrapper for transactional emails.
 function emailLayout({ siteName, heading, bodyHtml, buttonText, buttonUrl, footer }) {
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  return `<!doctype html><html><body style="margin:0;background:#000;padding:32px 16px;font-family:Arial,Helvetica,sans-serif;color:#f3f0ea">
+  return `<!doctype html><html><body style="margin:0;background:#070605;padding:32px 16px;font-family:Arial,Helvetica,sans-serif;color:#f3f0ea">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td align="center">
-<table role="presentation" width="100%" style="max-width:520px;background:#151515;border-radius:10px;padding:32px" cellpadding="0" cellspacing="0">
-<tr><td style="font-size:22px;font-weight:bold;color:#ff4a57;letter-spacing:.5px;padding-bottom:20px">${esc(siteName)}</td></tr>
+<table role="presentation" width="100%" style="max-width:520px;background:#12100d;border:1px solid #3a3223;border-radius:10px;padding:32px" cellpadding="0" cellspacing="0">
+<tr><td style="font-size:22px;font-weight:bold;color:#e0bd68;font-family:Georgia,'Times New Roman',serif;letter-spacing:1px;padding-bottom:20px">${esc(siteName)}</td></tr>
 <tr><td style="font-size:20px;font-weight:bold;padding-bottom:12px">${esc(heading)}</td></tr>
 <tr><td style="font-size:15px;line-height:1.6;color:#d6d1c8">${bodyHtml}</td></tr>
-${buttonUrl ? `<tr><td style="padding:24px 0"><a href="${esc(buttonUrl)}" style="background:#d11f2e;color:#fff;text-decoration:none;font-weight:bold;padding:12px 22px;border-radius:6px;display:inline-block">${esc(buttonText)}</a></td></tr>` : ''}
+${buttonUrl ? `<tr><td style="padding:24px 0"><a href="${esc(buttonUrl)}" style="background:#c9a24b;color:#17110a;text-decoration:none;font-weight:bold;padding:12px 22px;border-radius:6px;display:inline-block">${esc(buttonText)}</a></td></tr>` : ''}
 <tr><td style="font-size:12px;color:#8f8a82;padding-top:8px">${esc(footer || '')}</td></tr>
 </table></td></tr></table></body></html>`;
 }

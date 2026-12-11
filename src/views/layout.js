@@ -19,7 +19,7 @@ function page(req, { title, description, body, bodyClass = '', data = null, scri
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${fullTitle}</title>
 <meta name="description" content="${description || s.site_tagline}">
-<meta name="theme-color" content="#000000">
+<meta name="theme-color" content="#070605">
 <meta name="color-scheme" content="dark">
 <meta name="csrf-token" content="${req.csrfToken}">
 ${noindex ? html`<meta name="robots" content="noindex">` : ''}
@@ -28,8 +28,8 @@ ${noindex ? html`<meta name="robots" content="noindex">` : ''}
 <meta property="og:description" content="${description || s.site_tagline}">
 ${ogImage ? html`<meta property="og:image" content="${ogImage}">` : ''}
 <link rel="icon" href="${asset('img/favicon.svg')}" type="image/svg+xml">
-<link rel="preload" href="${asset('fonts/anton-400.woff')}" as="font" type="font/woff" crossorigin>
-<link rel="preload" href="${asset('fonts/fira-400.woff')}" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="${asset('fonts/cormorant-garamond-latin-600-normal.woff')}" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="${asset('fonts/jost-latin-400-normal.woff')}" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="${asset('css/app.css')}">
 </head>
 <body class="${bodyClass}">
