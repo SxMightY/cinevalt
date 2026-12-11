@@ -48,6 +48,12 @@ module.exports = {
     pass: env.SMTP_PASS || '',
     from: env.SMTP_FROM || env.SMTP_USER || '',
   },
+  // Email through an HTTPS API instead of SMTP (for hosts that block SMTP, like Railway's free and Hobby plans).
+  mailApi: {
+    provider: (env.MAIL_API || '').toLowerCase(),   // 'resend' or 'brevo'
+    key: env.MAIL_API_KEY || '',
+    from: env.MAIL_FROM || env.SMTP_FROM || '',     // "Name <address@example.com>" or just the address
+  },
   ffmpegPath: env.FFMPEG_PATH || 'ffmpeg',
   ffprobePath: env.FFPROBE_PATH || 'ffprobe',
   logRequests: bool(env.LOG_REQUESTS, false),

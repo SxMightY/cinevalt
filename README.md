@@ -82,6 +82,7 @@ Copy `.env.example` to `.env` and edit it. The important settings:
 | `TRUST_PROXY` | Set to `true` behind Nginx, Caddy, Cloudflare or a host's load balancer. |
 | `DATA_DIR` | Where the database and uploads live (default `./data`). **Back this up.** |
 | `SMTP_*` | Your email provider's SMTP details. Without them, emails are printed in the server log. |
+| `MAIL_API`, `MAIL_API_KEY`, `MAIL_FROM` | Send email through Resend or Brevo's web API instead of SMTP. Use this where SMTP is blocked (for example Railway Free/Hobby). |
 | `MAX_VIDEO_MB` | Upload limit per video file (default 20 GB). |
 
 ---

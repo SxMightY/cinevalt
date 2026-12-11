@@ -1,5 +1,5 @@
 'use strict';
-// Outgoing email over SMTP (works with Gmail, Brevo, Mailgun, SendGrid, Resend, Zoho, Amazon SES...).
+// Outgoing email over SMTP, or over an HTTPS email API (Resend or Brevo) when MAIL_API is set (works with Gmail, Brevo, Mailgun, SendGrid, Resend, Zoho, Amazon SES...).
 // Built on node:net / node:tls so it needs no packages. Emails go through a small database queue
 // with retries. When SMTP is not configured, emails are written to the server log instead.
 const net = require('node:net');
@@ -9,7 +9,33 @@ const crypto = require('node:crypto');
 const config = require('../config');
 const db = require('../db');
 
-const isConfigured = () => Boolean(config.smtp.host && config.smtp.from);
+const apiConfigured = () => Boolean(['resend', 'brevo'].includes(config.mailApi.provider) && config.mailApi.key && config.mailApi.from);
+const isConfigured = () => apiConfigured() || Boolean(config.smtp.host && config.smtp.from);
+
+// Send through an HTTPS email API (Resend or Brevo). Plain web requests, so no SMTP port is needed.
+async function apiSend({ to, subject, text, html, fromName }) {
+  const { provider, key, from } = config.mailApi;
+  const m = /^\s*(.*?)\s*<([^>]+)>\s*$/.exec(from);
+  const address = m ? m[2].trim() : from.trim();
+  const name = (m && m[1].replace(/^"|"$/g, '')) || fromName || '';
+  let url, headers, body;
+  if (provider === 'resend') {
+    url = 'https://api.resend.com/emails';
+    headers = { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' };
+    body = { from: name ? `${name} <${address}>` : address, to: [to], subject, text, ...(html ? { html } : {}) };
+  } else {
+    url = 'https://api.brevo.com/v3/smtp/email';
+    headers = { 'api-key': key, 'Content-Type': 'application/json', accept: 'application/json' };
+    body = { sender: { email: address, ...(name ? { name } : {}) }, to: [{ email: to }], subject, textContent: text, ...(html ? { htmlContent: html } : {}) };
+  }
+  let res;
+  try {
+    res = await fetch(url, { method: 'POST', headers, body: JSON.stringify(body), signal: AbortSignal.timeout(20000) });
+  } catch (err) {
+    throw new Error(`${provider} API request failed: ${err.cause ? `${err.cause.code || ''} ${err.cause.message || ''}` : err.message}`.trim());
+  }
+  if (!res.ok) throw new Error(`${provider} API error ${res.status}: ${(await res.text().catch(() => '')).slice(0, 300)}`);
+}
 
 function encodeHeader(s) {
   // RFC 2047 for non-ASCII subjects and names
@@ -140,7 +166,9 @@ async function processQueue() {
     const batch = db.all("SELECT * FROM email_queue WHERE status = 'queued' AND send_after <= ? ORDER BY id LIMIT 20", db.now());
     for (const m of batch) {
       try {
-        if (isConfigured()) {
+        if (apiConfigured()) {
+          await apiSend({ to: m.to_email, subject: m.subject, text: m.text_body, html: m.html_body, fromName });
+        } else if (isConfigured()) {
           await smtpSend(config.smtp, { to: m.to_email, subject: m.subject, text: m.text_body, html: m.html_body, fromName });
         } else {
           console.log(`\n[mail] SMTP is not configured, so this email was logged instead of sent.\n  To: ${m.to_email}\n  Subject: ${m.subject}\n${m.text_body.split('\n').map((l) => `  ${l}`).join('\n')}\n`);

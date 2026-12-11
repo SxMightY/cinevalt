@@ -134,7 +134,7 @@ if (require.main === module) {
       console.log(`  ${config.publicUrl}/admin/setup?token=${token}\n  or run: npm run create-admin\n`);
     }
     if (!require('./src/lib/media').ffmpegAvailable()) console.log('Note: ffmpeg was not found. Uploads still work; automatic conversion and extra qualities are off.');
-    if (!require('./src/lib/mailer').isConfigured()) console.log('Note: SMTP is not configured. Emails (like password resets) are printed here instead of sent.');
+    if (!require('./src/lib/mailer').isConfigured()) console.log('Note: email is not configured (set MAIL_API or SMTP_*). Emails (like password resets) are printed here instead of sent.');
     const shutdown = () => { console.log('Shutting down…'); server.close(() => { db.db.close(); process.exit(0); }); setTimeout(() => process.exit(0), 5000).unref(); };
     process.on('SIGTERM', shutdown);
     process.on('SIGINT', shutdown);
