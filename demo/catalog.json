@@ -1,0 +1,173 @@
+{
+  "note": "Fictional demo catalogue. All titles, people and artwork are invented for this demo and can be removed from Admin > Settings.",
+  "titles": [
+    {
+      "slug": "neon-requiem", "title": "Neon Requiem", "type": "movie", "release_date": "2025-09-12", "duration": 118, "rating": "R",
+      "language": "English", "country": "United States", "genres": ["Sci-Fi", "Thriller", "Crime"],
+      "tagline": "In a city that never sleeps, one detective learns to dream.",
+      "description": "In a rain-soaked megacity that runs on borrowed memories, a burned-out investigator takes one last case: a missing archivist whose final upload could erase the city's past. The deeper she digs, the less certain she is which of her own memories are real.",
+      "director": "Mara Okonjo", "music": "Ilse Varga",
+      "cast": ["Dayo Adebayo as Detective Ife Cole", "Lena Strand as Archivist Noor", "Theo Marchetti as Silas Vane", "Grace Ndukwe as Captain Bello", "Kenji Hara as The Broker"],
+      "motif": "skyline", "sky": ["#07010f", "#2a0838", "#ff2e88"], "accent": "#29e3ff", "when": "Now streaming",
+      "pin": ["featured", "trending"], "downloads": true, "trailer": true
+    },
+    {
+      "slug": "saltwater-saints", "title": "Saltwater Saints", "type": "movie", "release_date": "2024-03-08", "duration": 109, "rating": "PG-13",
+      "language": "English, Yoruba", "country": "Nigeria", "genres": ["Drama", "Family"],
+      "tagline": "The tide always comes home.",
+      "description": "Three generations of a Lagos fishing family fight to keep their boat, their beach and each other as developers close in on the lagoon. When the youngest daughter wins a scholarship abroad, everyone has to decide what home is worth.",
+      "director": "Tobi Adeyemi", "music": "Femi Lawal",
+      "cast": ["Funmi Ojo as Mama Bisi", "Chidi Eze as Kunle", "Ada Okafor as Tolu", "Segun Bakare as Baba Akin", "Ngozi Umeh as Aunty Rose"],
+      "motif": "waves", "boat": true, "sky": ["#2b0f2e", "#b8402e", "#f6a04d"], "accent": "#ffd27a", "ground": "#0b1a2a", "when": "Now streaming",
+      "pin": ["featured", "popular"], "downloads": true, "trailer": false, "trailer_url": ""
+    },
+    {
+      "slug": "orbit-of-ash", "title": "Orbit of Ash", "type": "movie", "release_date": "2025-06-20", "duration": 134, "rating": "PG-13",
+      "language": "English", "country": "United Kingdom", "genres": ["Sci-Fi", "Adventure", "Drama"],
+      "tagline": "Forty days of air. Four hundred days from home.",
+      "description": "After a solar storm cripples their survey ship, a five-person crew drifts into the orbit of a dead planet. To get home they must land on its surface, where the ash holds a signal that should not exist.",
+      "director": "Rhys Calloway", "music": "Amara Diallo",
+      "cast": ["Imogen Hart as Commander Vale", "Kofi Mensah as Engineer Osei", "Priya Raman as Dr. Leela Shah", "Jonas Berg as Pilot Arne", "Hana Sato as Mika"],
+      "motif": "planet", "sky": ["#020208", "#0b1022", "#1c1530"], "accent": "#ff8a3d", "when": "Now streaming",
+      "pin": ["featured"], "downloads": true, "trailer": true
+    },
+    {
+      "slug": "the-glass-orchard", "title": "The Glass Orchard", "type": "movie", "release_date": "2024-10-25", "duration": 126, "rating": "PG-13",
+      "language": "English", "country": "Ireland", "genres": ["Drama", "Mystery"],
+      "tagline": "Every harvest hides a secret.",
+      "description": "When a famed botanist dies, her four estranged children return to the greenhouse estate she spent her life building. Buried beneath each tree they find a letter, and every letter rewrites the story of their family.",
+      "director": "Siobhan Keane", "music": "Ola Nwosu",
+      "cast": ["Maeve Doyle as Clare", "Callum Reid as Rory", "Esi Owusu as Nell", "Patrick Byrne as Fintan", "Ruth Hale as Agnes"],
+      "motif": "greenhouse", "sky": ["#06120f", "#10342c", "#2f6b56"], "accent": "#ffc35c", "ground": "#050806", "when": "Now streaming",
+      "pin": ["featured"], "downloads": false, "trailer": false
+    },
+    {
+      "slug": "velvet-static", "title": "Velvet Static", "type": "movie", "release_date": "2022-11-04", "duration": 112, "rating": "R",
+      "language": "English", "country": "Canada", "genres": ["Crime", "Thriller"],
+      "tagline": "A midnight caller. A confession nobody was meant to hear.",
+      "description": "A late-night radio host takes a call from a stranger who confesses to a crime that hasn't happened yet. As the hours tick toward dawn, she has to keep him on air long enough to find him.",
+      "director": "Celine Moreau", "music": "Daniel Asante",
+      "cast": ["Nadia Fontaine as Juno Blake", "Marcus Lee as Caller", "Owen Clarke as Producer Walt", "Bisi Coker as Detective Ama"],
+      "motif": "rings", "sky": ["#0b0210", "#2d0730", "#7a1238"], "accent": "#ff4d6d", "when": "Now streaming",
+      "pin": ["trending"], "downloads": true, "trailer": false
+    },
+    {
+      "slug": "iron-lullaby", "title": "Iron Lullaby", "type": "movie", "release_date": "2024-07-19", "duration": 121, "rating": "R",
+      "language": "English", "country": "South Africa", "genres": ["Action", "Thriller", "Sci-Fi"],
+      "tagline": "She was built to protect. Now she is learning to forget.",
+      "description": "A decommissioned security android escapes the scrapyard with one corrupted instruction: keep the child safe. Hunted across the mountains by the company that made her, she must decide which of her memories to trust.",
+      "director": "Thabo Nkosi", "music": "Ilse Varga",
+      "cast": ["Zola Mbeki as Unit Seven", "Lindiwe Khumalo as Ayanda", "Erik Voss as Director Kane", "Samuel Dube as Jonah"],
+      "motif": "ridges", "figure": true, "sky": ["#05070c", "#1b2a3a", "#5a6c80"], "accent": "#ff3d3d", "when": "Now streaming",
+      "pin": ["popular"], "downloads": true, "trailer": true
+    },
+    {
+      "slug": "wildflower-season", "title": "Wildflower Season", "type": "movie", "release_date": "2023-05-26", "duration": 101, "rating": "PG",
+      "language": "English", "country": "United States", "genres": ["Romance", "Comedy"],
+      "tagline": "Some summers change everything.",
+      "description": "A city florist inherits a failing flower farm and has one season to make it bloom. The only person who can help is the neighbour who has been trying to buy the land for years.",
+      "director": "Hannah Ruiz", "music": "Sola Peters",
+      "cast": ["Maya Collins as June", "Ethan Brooks as Cal", "Rosa Delgado as Abuela Inés", "Kayode Bello as Dami"],
+      "motif": "particles", "flowers": true, "petals": ["#ff7aa8", "#ffd166", "#ffffff", "#c77dff", "#ff9f68"], "sky": ["#1a2f5a", "#e07a8f", "#ffc38a"], "accent": "#ffe29a", "ground": "#123018", "when": "Now streaming",
+      "pin": [], "downloads": true, "trailer": false
+    },
+    {
+      "slug": "under-the-harmattan", "title": "Under the Harmattan", "type": "movie", "release_date": "2024-01-15", "duration": 94, "rating": "PG",
+      "language": "Hausa, English", "country": "Niger", "genres": ["Documentary"],
+      "tagline": "One dusty season. A thousand stories.",
+      "description": "A year with the traders, drummers and dreamers of a Sahel market town, filmed through the dry months when the harmattan wind turns the sky to gold. A portrait of patience, trade and music.",
+      "director": "Aminu Garba", "music": "Fati Musa",
+      "cast": ["Hajiya Zainab as Herself", "Musa Danladi as Himself", "Halima Sani as Herself"],
+      "motif": "dunes", "sky": ["#3a2414", "#b8783f", "#e8b77a"], "accent": "#ffd9a0", "when": "Now streaming",
+      "pin": [], "downloads": true, "trailer": false
+    },
+    {
+      "slug": "ember-protocol", "title": "Ember Protocol", "type": "movie", "release_date": "2025-11-07", "duration": 115, "rating": "PG-13",
+      "language": "English", "country": "Australia", "genres": ["Action", "Thriller"],
+      "tagline": "Seven hours to stop a fire nobody can see.",
+      "description": "When a wildfire cuts off a coastal town, a retired smokejumper and a rookie dispatcher are the only ones who notice the fire is moving against the wind. Someone is steering it.",
+      "director": "Liam Archer", "music": "Daniel Asante",
+      "cast": ["Jack Morrow as Hal Brennan", "Aisha Bello as Kemi", "Sophie Tran as Mayor Ellis", "Ray Cooper as Dutch"],
+      "motif": "particles", "sky": ["#050101", "#2a0603", "#7a1a07"], "accent": "#ff6a1a", "when": "Now streaming",
+      "pin": ["trending"], "downloads": true, "trailer": true
+    },
+    {
+      "slug": "paper-kingdoms", "title": "Paper Kingdoms", "type": "movie", "release_date": "2022-12-16", "duration": 93, "rating": "PG",
+      "language": "English", "country": "Japan", "genres": ["Animation", "Family", "Fantasy"],
+      "tagline": "Fold a dream. Watch it fly.",
+      "description": "A shy girl discovers that the paper animals she folds come alive at night. When her favourite crane goes missing, she follows it into a kingdom built entirely of paper, where rain is the greatest danger of all.",
+      "director": "Aiko Mori", "music": "Ren Takada",
+      "cast": ["Yuna Kato as Hana", "Ben Ashford as Crane", "Mira Patel as Queen Origami", "Tomi Ade as Moth"],
+      "motif": "origami", "petals": ["#ffd166", "#ef476f", "#06d6a0", "#f8f4e3", "#ffadad"], "sky": ["#7fb7be", "#bfe3e0", "#f6efe0"], "accent": "#ef476f", "titleColor": "#ffffff", "when": "Now streaming",
+      "pin": ["popular"], "downloads": true, "trailer": false
+    },
+    {
+      "slug": "the-ninth-parallel", "title": "The Ninth Parallel", "type": "movie", "release_date": "2023-08-18", "duration": 123, "rating": "R",
+      "language": "English, French", "country": "France", "genres": ["Thriller", "Mystery"],
+      "tagline": "The border moved overnight. So did everyone's story.",
+      "description": "A cartographer wakes to find the border on every official map has shifted forty kilometres overnight, and nobody else remembers it ever being different. Only her own hand-drawn maps prove otherwise.",
+      "director": "Élodie Garnier", "music": "Amara Diallo",
+      "cast": ["Claire Dumont as Inès Laurent", "Yusuf Kaya as Emre", "Marc Dubois as Minister Roux", "Adwoa Mensah as Sefa"],
+      "motif": "globe", "sky": ["#010805", "#04241a", "#0d5a3e"], "accent": "#7dffb3", "when": "Now streaming",
+      "pin": [], "downloads": false, "trailer": false
+    },
+    {
+      "slug": "midnight-at-the-marigold", "title": "Midnight at the Marigold", "type": "movie", "release_date": "2024-12-06", "duration": 98, "rating": "PG-13",
+      "language": "English", "country": "India", "genres": ["Comedy", "Drama"],
+      "tagline": "One hotel. One night. Every guest has a reason to leave by morning.",
+      "description": "On the night of a citywide blackout, the night manager of a faded hotel has to keep a wedding party, a jewel thief, a runaway pop star and his own mother from finding out about each other.",
+      "director": "Arjun Mehta", "music": "Sola Peters",
+      "cast": ["Rohan Kapoor as Vikram", "Asha Iyer as Ma", "Leila Haddad as Zara Moon", "Ikenna Obi as Mr. Okafor"],
+      "motif": "facade", "sky": ["#030712", "#111a3d", "#2a2f6b"], "accent": "#ffb02e", "when": "Now streaming",
+      "pin": [], "downloads": true, "trailer": false
+    },
+    {
+      "slug": "low-tide-diaries", "title": "Low Tide Diaries", "type": "series", "release_date": "2024-09-01", "duration": 46, "rating": "TV-14",
+      "language": "English", "country": "United Kingdom", "genres": ["Drama", "Romance"],
+      "tagline": "A small town. A long summer. Secrets the sea gives back.",
+      "description": "Four friends spend their last summer before university in a seaside town where the tide reveals something new every week. Including, eventually, the truth about the night one of them disappeared.",
+      "director": "Freya Holloway", "music": "Femi Lawal",
+      "cast": ["Isla Grant as Robin", "Noah Asante as Kwame", "Evie Marsh as Lou", "Ben Talbot as Fitz"],
+      "motif": "waves", "moon": true, "sky": ["#02040c", "#0c1a3a", "#274a7a"], "accent": "#cfe3ff", "ground": "#020610", "when": "New episodes weekly",
+      "pin": ["featured", "trending"], "downloads": true, "trailer": false,
+      "episodes": [
+        { "season": 1, "number": 1, "title": "Spring Tide", "duration": 48, "description": "Robin comes home for the summer and finds her best friend's name carved into the sea wall." },
+        { "season": 1, "number": 2, "title": "The Jetty", "duration": 45, "description": "A storm washes up a camera that has been missing for three years." },
+        { "season": 1, "number": 3, "title": "Neap", "duration": 44, "description": "Kwame finally tells Robin what he saw that night, but leaves out the part that matters." },
+        { "season": 1, "number": 4, "title": "Undertow", "duration": 51, "description": "The town's regatta brings everyone to the water, and the truth to the surface." }
+      ]
+    },
+    {
+      "slug": "deep-frequency", "title": "Deep Frequency", "type": "series", "release_date": "2025-02-14", "duration": 52, "rating": "TV-MA",
+      "language": "English", "country": "Canada", "genres": ["Sci-Fi", "Mystery", "Thriller"],
+      "tagline": "Something is answering.",
+      "description": "A team at a remote listening station picks up a signal buried beneath ocean noise. Every time they decode a little more of it, something in the station changes.",
+      "director": "Celine Moreau", "music": "Ren Takada",
+      "cast": ["Nadia Fontaine as Dr. Mara Quinn", "Kofi Mensah as Ellis", "Hana Sato as June Park", "Owen Clarke as Director Hale"],
+      "motif": "waveform", "sky": ["#000302", "#021510", "#053025"], "accent": "#3dffa8", "when": "Season two now streaming",
+      "pin": ["popular"], "downloads": false, "trailer": true,
+      "episodes": [
+        { "season": 1, "number": 1, "title": "Carrier Wave", "duration": 54, "description": "The station logs a pattern that repeats every 47 minutes." },
+        { "season": 1, "number": 2, "title": "Sideband", "duration": 51, "description": "June hears her own voice inside the signal." },
+        { "season": 1, "number": 3, "title": "Dead Air", "duration": 55, "description": "The supply ship doesn't arrive, and the radio goes silent." },
+        { "season": 2, "number": 1, "title": "Return Path", "duration": 52, "description": "A year later, a new crew arrives to find the station spotless and the logs erased." },
+        { "season": 2, "number": 2, "title": "Echo Chamber", "duration": 50, "description": "Mara's notes describe events that haven't happened yet." }
+      ]
+    },
+    {
+      "slug": "kitchen-kings-of-ikeja", "title": "Kitchen Kings of Ikeja", "type": "series", "release_date": "2023-10-06", "duration": 28, "rating": "TV-PG",
+      "language": "English, Pidgin", "country": "Nigeria", "genres": ["Comedy"],
+      "tagline": "Six cooks. One tiny kitchen. A very loud landlord.",
+      "description": "Six cooks share one cramped kitchen in Ikeja and compete for the same lunchtime crowd. Rivalries simmer, recipes go missing and the landlord wants everyone out by the end of the month.",
+      "director": "Tobi Adeyemi", "music": "Femi Lawal",
+      "cast": ["Bimbo Akande as Madam Toyin", "Emeka Nwankwo as Chef Obi", "Tayo Adeleke as Landlord Sunday", "Kemi Lawson as Joke"],
+      "motif": "rings", "steam": true, "sky": ["#140603", "#5a1d08", "#c2491a"], "accent": "#ffcf4d", "when": "Now streaming",
+      "pin": [], "downloads": true, "trailer": false,
+      "episodes": [
+        { "season": 1, "number": 1, "title": "Rent Is Due", "duration": 27, "description": "The landlord announces a cooking contest. The winner keeps the kitchen." },
+        { "season": 1, "number": 2, "title": "The Missing Pepper Soup", "duration": 29, "description": "Someone steals Madam Toyin's secret recipe, and everyone is a suspect." },
+        { "season": 1, "number": 3, "title": "Generator Wahala", "duration": 28, "description": "A power cut on the day of the contest forces six rivals to share one stove." }
+      ]
+    }
+  ]
+}
